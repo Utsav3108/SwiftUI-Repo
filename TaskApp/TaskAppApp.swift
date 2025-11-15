@@ -7,11 +7,19 @@
 
 import SwiftUI
 
+let defaultFont = "Roboto-Regular"
+
+
 @main
 struct TaskAppApp: App {
+    
+    
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            Login2()
+                .font(.custom(defaultFont, size: 14))
+                .foregroundStyle(Color.white)
         }
     }
 }
